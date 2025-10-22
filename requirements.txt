@@ -1,0 +1,41 @@
+# Core dependencies
+streamlit==1.28.1
+openai==1.3.0
+whisper==1.1.10
+pyannote.audio==3.1.1
+librosa==0.10.1
+moviepy==1.0.3
+pydub==0.25.1
+
+# NLP and ML
+transformers==4.35.2
+torch==2.1.0
+spacy==3.7.2
+nltk==3.8.1
+scikit-learn==1.3.2
+
+# Data processing
+pandas==2.1.3
+numpy==1.24.3
+plotly==5.17.0
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# APIs and integrations
+google-api-python-client==2.108.0
+google-auth-httplib2==0.1.1
+google-auth-oauthlib==1.1.0
+notion-client==2.2.1
+requests==2.31.0
+
+# Audio processing
+soundfile==0.12.1
+webrtcvad==2.0.10
+pyaudio==0.2.11
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
+fastapi==0.104.1
+uvicorn==0.24.0
+
